@@ -6,9 +6,9 @@ image: chocolate-chip.jpg
 tags: vegetarian, vegan
 
 ingredients:
-- 250 g Butter
+- 250 g Butter / Kokosfett / vegane Butter
 - 125 g Zucker
-- 2 Eier (L), oder 20g Chia in 150g Wasser pürieren
+- 2 Eier (L), oder 20g Chia in 120g Wasser pürieren
 - 1 Pckg Vanillezucker
 - 125 g brauner Zucker (grob)
 - 320 g Mehl
@@ -17,7 +17,7 @@ ingredients:
 - 250 g Schokolade/Kuvertüre - gern gemischte Sorten
 
 directions:
-- Butter in einer Pfanne schmelzen und anbräunen
+- Butter in einer Pfanne schmelzen, Kuh-Butter ggf. anbräunen
 - Butter auf Körpertemperatur abkühlen lassen
 - Zucker, Vanillezucker und Eier/Chiapampe schaumig schlagen
 - Butter, Eizucker und braunen Zucker grob verrühren
@@ -36,7 +36,11 @@ directions:
 Cookies!
 Leicht weicher Teig, spürbar salzig - und viele große Schokoladenstücke!
 
-Der Teig muss wirklich einige Stunden in den Kühlschrank, besser einen Tag. 
+Seit 2025 experimentiere ich dieses Rezept auch vegan.
+Chia-Püree ist konsistenzmäßig ein super Ersatz für (nicht getrenntes) Ei, aber leider etwas grau.
+"Vegane Butter" ist leider ein weites Feld - ich habe noch nichts gefunden, was sich so bräunen/karamellisieren lässt wie Kuhbutter.
+
+Der Teig muss wirklich eine Stunde in den Kühlschrank, besser einen Tag.
 Man kann auch gut viel Teig machen und dann am zweiten und dritten Tag jeweils frische Kekse backen.
 
 Das Rezept ist heftig angeregt von [seriouseats](http://www.seriouseats.com/recipes/2013/12/the-food-lab-best-chocolate-chip-cookie-recipe.html).
