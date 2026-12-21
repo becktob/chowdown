@@ -14,8 +14,10 @@ ingredients:
 - 100 g Butter, weich
 
 directions:
-- Mischen
-- verteilen
+- Eier + Zucker schaumig schlagen
+- Schokolade und Butter schmelzen
+- mischen
+- in Gläser verteilen
 - frieren
 - backen
 - fertig
@@ -23,3 +25,4 @@ directions:
 ---
 
 Schokosoufflé, von Toto.
+Ungefähr 8 kleine Gläser.
